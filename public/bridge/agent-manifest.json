@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "jeonse_guard"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

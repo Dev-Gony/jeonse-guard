@@ -1,0 +1,332 @@
+{
+  "browser": "161.0.8219.4",
+  "checks": [
+    {
+      "name": "desktop: title",
+      "ok": true,
+      "detail": "Jeonse Guard — jeonse safety inspection agent"
+    },
+    {
+      "name": "desktop: hero heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: three sample scenarios",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: initial form is assessed",
+      "ok": true,
+      "detail": "Caution 30"
+    },
+    {
+      "name": "desktop: agent runtime booted",
+      "ok": true,
+      "detail": "state=needs-key"
+    },
+    {
+      "name": "desktop: runtime composed app",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: chat input visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop: seven website actions registered",
+      "ok": true,
+      "detail": "['get_jeonse_state', 'assess_contract', 'build_action_plan', 'load_scenario', 'update_checklist', 'get_report', 'reset_checklist']"
+    },
+    {
+      "name": "desktop: action status shows 7 connected",
+      "ok": true,
+      "detail": "7 website actions connected"
+    },
+    {
+      "name": "desktop: agent-manifest.json served",
+      "ok": true,
+      "detail": "{'name': 'jeonse_guard', 'front': 'jeonse_guard_concierge'}"
+    },
+    {
+      "name": "clean: grade Low risk",
+      "ok": true,
+      "detail": "Low risk"
+    },
+    {
+      "name": "clean: score 0",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "clean: expiry re-check first",
+      "ok": true,
+      "detail": "['Re-check the registry and confirm the expiry plan', 'Keep your protections in place until the deposit is back', 'Re-check the registry every few months']"
+    },
+    {
+      "name": "clean: four checks passed",
+      "ok": true,
+      "detail": "passed=4"
+    },
+    {
+      "name": "corp: grade Caution",
+      "ok": true,
+      "detail": "Caution"
+    },
+    {
+      "name": "corp: score 39",
+      "ok": true,
+      "detail": "39"
+    },
+    {
+      "name": "corp: guarantee transfer first",
+      "ok": true,
+      "detail": "['Transfer the guarantee and loan to the new owner', 'Get a lease contract in the new owner’s name', 'Pull a fresh registry extract and building register']"
+    },
+    {
+      "name": "corp: landlord change finding listed",
+      "ok": true,
+      "detail": "['Landlord changed: a corporation', 'Jeonse ratio is 87.2%', 'Landlord is a corporation']"
+    },
+    {
+      "name": "crisis: grade Critical",
+      "ok": true,
+      "detail": "Critical"
+    },
+    {
+      "name": "crisis: score 100",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "name": "crisis: D+5 day pill",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "crisis: do not move out first",
+      "ok": true,
+      "detail": "['Do not move out or move your resident registration yet', 'Re-register your residence at the property (재전입)', 'File a leasehold registration order (임차권등기명령)']"
+    },
+    {
+      "name": "crisis: re-register second",
+      "ok": true,
+      "detail": "Re-register your residence at the property (재전입)"
+    },
+    {
+      "name": "crisis: leasehold order third",
+      "ok": true,
+      "detail": "File a leasehold registration order (임차권등기명령)"
+    },
+    {
+      "name": "crisis: recovery timeline visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "crisis: notice milestone done",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "recovery: opposability held after re-registration",
+      "ok": true,
+      "detail": "Held"
+    },
+    {
+      "name": "recovery: still critical before approval",
+      "ok": true,
+      "detail": "Critical"
+    },
+    {
+      "name": "recovery: priority right held after leasehold order",
+      "ok": true,
+      "detail": "Held"
+    },
+    {
+      "name": "recovery: grade Recovered",
+      "ok": true,
+      "detail": "Recovered"
+    },
+    {
+      "name": "recovery: residual score 10",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "name": "recovery: recovered banner shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "recovery: close out after approval first",
+      "ok": true,
+      "detail": "['Close out after approval', 'Photograph and duplicate every document you submit', 'Re-check the registry every few months']"
+    },
+    {
+      "name": "recovery: all milestones done",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reload: recovered state persisted",
+      "ok": true,
+      "detail": "Recovered"
+    },
+    {
+      "name": "reload: checked action persisted",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reload: checked action text says 1 of",
+      "ok": true,
+      "detail": "1 of 3 done"
+    },
+    {
+      "name": "export: markdown filename",
+      "ok": true,
+      "detail": "jeonse-guard-report-20261225-2335.md"
+    },
+    {
+      "name": "export: markdown has report title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export: markdown has recovery timeline",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export: markdown says Recovered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export: markdown has no undefined",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export: json filename",
+      "ok": true,
+      "detail": "jeonse-guard-report-20261225-2335.json"
+    },
+    {
+      "name": "export: json grade recovered",
+      "ok": true,
+      "detail": "recovered"
+    },
+    {
+      "name": "export: json has no personal fields",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "export: json recovery milestones all done",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "lang: heading in Korean",
+      "ok": true,
+      "detail": "계약 전에 전세를 점검하고, 보증이 막혔다면 지금 무엇을 해야 할지 순서"
+    },
+    {
+      "name": "lang: grade pill in Korean",
+      "ok": true,
+      "detail": "회복 완료"
+    },
+    {
+      "name": "lang: scenario card in Korean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "lang: back to English",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "form: before-signing safeguards visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "form: stage cleared scenario flag",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reset: back to empty before-signing form",
+      "ok": true,
+      "detail": "Caution 30"
+    },
+    {
+      "name": "desktop: no horizontal overflow",
+      "ok": true,
+      "detail": "scrollWidth=1280 body=1280 inner=1280"
+    },
+    {
+      "name": "desktop: no console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile: no horizontal overflow on load",
+      "ok": true,
+      "detail": "scrollWidth=390 body=390 inner=390"
+    },
+    {
+      "name": "mobile: result panel comes before the form",
+      "ok": true,
+      "detail": "{'side': 757.890625, 'main': 2495.65625}"
+    },
+    {
+      "name": "mobile: crisis grade Critical",
+      "ok": true,
+      "detail": "Critical"
+    },
+    {
+      "name": "mobile: crisis score 100",
+      "ok": true,
+      "detail": "100"
+    },
+    {
+      "name": "mobile: no horizontal overflow after crisis",
+      "ok": true,
+      "detail": "scrollWidth=390 body=390 inner=390"
+    },
+    {
+      "name": "mobile: milestone tap updates opposability",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "mobile: no horizontal overflow at the end",
+      "ok": true,
+      "detail": "scrollWidth=390 body=390 inner=390"
+    },
+    {
+      "name": "mobile: runtime mounted",
+      "ok": true,
+      "detail": "needs-key"
+    },
+    {
+      "name": "mobile: chat input exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile: no console errors",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "failures": [],
+  "result": "pass"
+}

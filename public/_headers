@@ -1,0 +1,20 @@
+# CORS for the public Open Agentic Web artifacts (Netlify / Cloudflare Pages format).
+# Every agent file below must be readable by a browser on another origin (§3.2, §3.3).
+/agent-manifest.json
+  Access-Control-Allow-Origin: *
+/jeonse_guard.network.json
+  Access-Control-Allow-Origin: *
+/jeonse_guard.hocon
+  Access-Control-Allow-Origin: *
+/links.json
+  Access-Control-Allow-Origin: *
+/agent-mcp.json
+  Access-Control-Allow-Origin: *
+/.well-known/*
+  Access-Control-Allow-Origin: *
+/bridge/*
+  Access-Control-Allow-Origin: *
+/site-actions.js
+  Access-Control-Allow-Origin: *
+/runtime/*
+  Access-Control-Allow-Origin: *

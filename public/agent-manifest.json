@@ -1,0 +1,86 @@
+{
+  "brand": "Jeonse Guard — Jeonse Safety Inspector",
+  "networks": [
+    {
+      "name": "jeonse_guard",
+      "front_man": "jeonse_guard_concierge",
+      "hocon": "./jeonse_guard.network.json",
+      "description": "Jeonse Guard checks a Korean jeonse lease — registry, landlord, guarantee and tenant protections — and turns the result into a prioritized action plan and the documents to collect.",
+      "tags": [
+        "agentified-website",
+        "jeonse",
+        "housing",
+        "korea"
+      ],
+      "sample_queries": [
+        "Is my current checklist risky? What should I do first?",
+        "Load the exemption crisis scenario and explain the D+240 recovery path.",
+        "The landlord changed to a corporation after I moved in. What do I need to do?",
+        "I just re-registered my residence. Update the checklist and re-assess.",
+        "Give me a Markdown report I can show a lawyer.",
+        "Can you sign a new lease or call HUG for me?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local site actions only. Jeonse Guard calls no partner network."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "jeonse_guard",
+    "front_man": "jeonse_guard_concierge",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#0f4c81"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "jeonse_guard",
+        "front_man": "jeonse_guard_concierge",
+        "aliases": [
+          "jeonse_guard",
+          "jeonse_guard_concierge"
+        ],
+        "url": "jeonse_guard"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_jeonse_state",
+      "assess_contract",
+      "build_action_plan",
+      "load_scenario",
+      "update_checklist",
+      "get_report",
+      "reset_checklist"
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#0f3d5c" />
+    <title>Jeonse Guard — jeonse safety inspection agent</title>
+    <meta
+      name="description"
+      content="Jeonse Guard checks a Korean jeonse lease before signing and, if the guarantee fails, shows the exact recovery path: risk score, legal reasons, action plan, documents and an agent-callable open agentic website."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!--
+      Open Agentic Web: the published agent network (jeonse_guard) is mounted here by
+      the reference browser runtime copied unchanged into /runtime/. The checklist page
+      above works without it; if the runtime fails to load, this section says so.
+    -->
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <div class="assistant-inner">
+        <p class="assistant-kicker">Open Agentic Web · agent-callable site</p>
+        <h2 id="assistant-heading">Ask Jeonse Guard</h2>
+        <p class="assistant-lead">
+          This chat is the site’s published agent network (<code>jeonse_guard</code>) running entirely in your browser.
+          It can read the checklist above, run the risk assessment, build the action plan, load a sample scenario and
+          export the report — through the same functions the page uses (<code>website_*</code> site actions).
+        </p>
+        <p class="assistant-note">
+          Your messages and this page’s checklist data go to the LLM provider you choose in <strong>⚙ AI model settings</strong>.
+          This site has no server and pays for no model: bring your own key (Otari, OpenRouter or another OpenAI-compatible
+          provider). Nothing irreversible can run — every action only reads or changes this browser’s checklist.
+        </p>
+        <p id="assistant-status" role="status">
+          Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.
+        </p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-tools">
+            <div data-ns-slot="agents"></div>
+            <details class="assistant-settings">
+              <summary>⚙ AI model settings</summary>
+              <div data-ns-slot="settings"></div>
+            </details>
+          </div>
+          <div data-ns-slot="chat"></div>
+        </div>
+        <details class="assistant-ways">
+          <summary>How other agents can use this site</summary>
+          <ul>
+            <li><a href="./agent-manifest.json">agent-manifest.json</a> — the manifest: networks, front agent, BYOK router, peer policy, site actions</li>
+            <li><a href="./jeonse_guard.network.json">jeonse_guard.network.json</a> — the resolved Neuro SAN agent network (data only)</li>
+            <li><a href="./links.json">links.json</a> — peer-network link map</li>
+            <li><a href="./agent-mcp.json">agent-mcp.json</a> · <a href="./.well-known/nsdeploy.json">.well-known/nsdeploy.json</a> · <a href="./.well-known/nsdeploy-agent.json">.well-known/nsdeploy-agent.json</a></li>
+            <li><a href="./bridge/action-bridge.html">bridge/action-bridge.html</a> — the action bridge another agent site loads before running this network</li>
+            <li>Network URL: <code>&lt;this site&gt;/jeonse_guard</code> — load it in any conforming runtime after the visitor agrees</li>
+          </ul>
+          <p class="assistant-ways-note">
+            Stage 1 conformance command:
+            <code>node conformance/check_site.mjs &lt;this site URL&gt;</code>
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

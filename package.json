@@ -1,0 +1,33 @@
+{
+  "name": "jeonse-guard",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Jeonse Guard — a jeonse safety inspection agent for Korean tenants (Open Agentic Web Challenge).",
+  "license": "MIT",
+  "author": "Dev-Gony",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build && vite build --config vite.site-actions.config.ts",
+    "preview": "node scripts/serve_dist.mjs dist 4173",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "python3 scripts/e2e_check.py",
+    "agent:build": "node agent-kit/agentify-website/scripts/build_network.mjs public/jeonse_guard.hocon --manifest public/agent-manifest.json --runtime public/runtime",
+    "agent:check": "node agent-kit/agentify-website/scripts/build_network.mjs public/jeonse_guard.hocon --manifest public/agent-manifest.json --runtime public/runtime --check"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
