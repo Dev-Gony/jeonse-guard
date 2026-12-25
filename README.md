@@ -178,11 +178,19 @@ DEVPOST_SUBMISSION.md      submission text draft, video script, pre-submit check
 | `npm run agent:check` | network/manifest/discovery/bridge consistency | 0 errors, 0 warnings |
 | `check_site.mjs` (Stage 1 conformance) | files + page check | PASS (`P2` skipped without a key) |
 
-## Deploying (next step — not done in this commit)
+## Live deployment
 
-1. Publish `dist/` on any HTTPS static host (GitHub Pages, Vercel, Netlify, Cloudflare Pages). Keep `agent-manifest.json`, `jeonse_guard.network.json`, `links.json`, `agent-mcp.json`, `.well-known/`, `bridge/`, `runtime/`, `site-actions.js` at the **root** (no SPA rewrites over them) and make sure the CORS headers are sent (use `_headers` on Netlify/Cloudflare, or `vercel.json` headers).
-2. Run `node conformance/check_site.mjs https://<site>/` and re-run it before the submission deadline; keep the site up through judging (submissions close 2027-01-12 01:00 KST; judging until 2027-01-18).
-3. With a low-limit Otari key, run the real-model path: `CONFORMANCE_OTARI_API_KEY=<key> node conformance/check_site.mjs https://<site>/` to settle `P2 page.model`, and try the sample queries in the chat.
+- **Live site (HTTPS, Vercel static · free Hobby tier): https://jeonse-guard-one.vercel.app/**
+- Source: https://github.com/Dev-Gony/jeonse-guard (public, `main`). `dist/` is built from this source (`npm run build`), not committed.
+- The Vercel project is named `jeonse-guard`; `jeonse-guard.vercel.app` belongs to someone else, so the production alias is `jeonse-guard-one.vercel.app`.
+- `vercel.json` sends `Access-Control-Allow-Origin: *` on every path (the `_headers` file does the same on Netlify / Cloudflare Pages). `agent-manifest.json`, `jeonse_guard.network.json`, `links.json`, `agent-mcp.json`, `.well-known/`, `bridge/`, `runtime/`, `site-actions.js` are all served at the **root** with HTTP 200 and `Access-Control-Allow-Origin: *`.
+- Stage 1 conformance against the live URL: **PASS** (all S1–R1 file checks incl. `S2 site.https`, `M2`/`N2` CORS, and page checks `P1`, `P3`, `P5`, `P6`; `P2 page.model` skipped in `--scripted-only`). Reports: `evidence/conformance-live-stage1-report.txt`, `evidence/conformance-live-files-report.txt`; live screenshot `evidence/06-live-deployed.png`.
+
+### Re-deploying / checking
+
+1. Build, then upload `dist/` + `vercel.json` to the `jeonse-guard` Vercel project (production). Keep the agent files at the root (no SPA rewrites over them).
+2. Re-run `node conformance/check_site.mjs https://jeonse-guard-one.vercel.app/` before the submission deadline; keep the site up through judging (submissions close 2027-01-12 01:00 KST; judging until 2027-01-18).
+3. With a low-limit Otari key, run the real-model path: `CONFORMANCE_OTARI_API_KEY=<key> node conformance/check_site.mjs https://jeonse-guard-one.vercel.app/` to settle `P2 page.model`, and try the sample queries in the chat.
 4. Record the < 2-minute demo video (browser footage + the entrant explaining) and submit on Devpost (see `DEVPOST_SUBMISSION.md`).
 
 ## Licences & attribution
