@@ -128,6 +128,34 @@ describe('deterministic engine', () => {
     expect(plan.items.map((i) => i.id)).toContain('registry_recheck');
   });
 
+  it('words “not sure” answers as unconfirmed, never as a confirmed violation', () => {
+    const input: AssessmentInput = {
+      ...emptyInput(),
+      stage: 'moved_in',
+      landlordChanged: 'unknown',
+      moveInReported: 'unknown',
+      fixedDate: 'unknown',
+      ownerMatchesContract: 'unknown',
+      taxDelinquent: 'unknown',
+    };
+    const assessment = assess(input, { now: NOW });
+    const unknown = (id: string) => assessment.findings.find((f) => f.id === id && f.status !== 'pass');
+    expect(unknown('owner_mismatch')?.titleKey).toBe('rule.owner_mismatch.unknownTitle');
+    expect(unknown('tax_delinquent')?.titleKey).toBe('rule.tax_delinquent.unknownTitle');
+    expect(unknown('no_move_in_report')?.titleKey).toBe('rule.no_move_in_report.unknownTitle');
+    expect(unknown('no_fixed_date')?.titleKey).toBe('rule.no_fixed_date.unknownTitle');
+    expect(unknown('landlord_changed')?.titleKey).toBe('rule.landlord_changed.unknownTitle');
+    for (const lang of ['en', 'ko'] as const) {
+      for (const f of assessment.findings) {
+        const title = t(lang, f.titleKey, f.evidence[0]?.vars);
+        // no raw template placeholder ({change}) may reach the screen
+        expect(title).not.toMatch(/\{[a-z]+\}/i);
+        if (f.status === 'unknown') expect(title).not.toBe(f.titleKey);
+      }
+      expect(t(lang, 'rule.owner_mismatch.unknownTitle')).not.toBe('rule.owner_mismatch.unknownTitle');
+    }
+  });
+
   it('flags a gap-lease ratio above 100% as critical', () => {
     const input = scenario('safe');
     input.marketValue = 190_000_000; // deposit 200M exceeds market value

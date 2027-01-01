@@ -189,7 +189,7 @@
     {
       "name": "export: markdown filename",
       "ok": true,
-      "detail": "jeonse-guard-report-20261225-2335.md"
+      "detail": "jeonse-guard-report-20270101-2251.md"
     },
     {
       "name": "export: markdown has report title",
@@ -214,7 +214,7 @@
     {
       "name": "export: json filename",
       "ok": true,
-      "detail": "jeonse-guard-report-20261225-2335.json"
+      "detail": "jeonse-guard-report-20270101-2251.json"
     },
     {
       "name": "export: json grade recovered",

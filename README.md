@@ -42,7 +42,7 @@ npm install
 npm run dev          # http://127.0.0.1:5173/  (assistant chat also works in dev)
 npm run build        # tsc + vite build → dist/ (app), then dist/site-actions.js (site actions)
 npm run preview      # static server for dist/ with CORS: http://127.0.0.1:4173/
-npm test             # Vitest unit tests (42)
+npm test             # Vitest unit tests (43)
 npm run test:e2e     # Playwright E2E, desktop + mobile, writes evidence/ (needs python3 + playwright)
 npm run agent:check  # verify the agent network, manifest and generated files
 ```
@@ -173,7 +173,7 @@ DEVPOST_SUBMISSION.md      submission text draft, video script, pre-submit check
 
 | Suite | What it covers | Result |
 | --- | --- | --- |
-| `npm test` (Vitest, 42 tests) | scoring for all three scenarios and recovery milestones, ratio/senior-debt math, opposability logic, pure/deterministic engine, local persistence & sanitisation, report JSON/Markdown in both languages, i18n key coverage, LLM adapter (mocked fetch, fallback), the 7 site actions (schema subset, 64 KB limit, flows) | 42 / 42 pass |
+| `npm test` (Vitest, 43 tests) | scoring for all three scenarios and recovery milestones, ratio/senior-debt math, opposability logic, pure/deterministic engine, local persistence & sanitisation, report JSON/Markdown in both languages, i18n key coverage, LLM adapter (mocked fetch, fallback), the 7 site actions (schema subset, 64 KB limit, flows), and that a “not sure” answer is worded as unconfirmed (never as a confirmed violation, never a raw `{change}` placeholder) | 43 / 43 pass |
 | `npm run test:e2e` (Playwright, 65 checks) | desktop 1280×800 + mobile 390×844: runtime boot, 7 actions registered, three scenarios, milestones → Recovered, persistence across reload, MD/JSON downloads, language toggle, stage change, no overflow, console errors 0 | 65 / 65 pass |
 | `npm run agent:check` | network/manifest/discovery/bridge consistency | 0 errors, 0 warnings |
 | `check_site.mjs` (Stage 1 conformance) | files + page check | PASS (`P2` skipped without a key) |

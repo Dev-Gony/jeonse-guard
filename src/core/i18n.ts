@@ -238,10 +238,11 @@ const en: Dict = {
   'rule.exemption_notice.evNoDate': 'Exemption notice recorded',
 
   'rule.landlord_changed.title': 'Landlord changed: {change}',
+  'rule.landlord_changed.unknownTitle': 'Ownership change not confirmed yet',
   'rule.landlord_changed.why':
     'An ownership change does not erase an existing lease or your opposability, but the new owner is now your landlord. Your guarantee and loan do not transfer by themselves — you must ask HUG and the bank to complete succession. “You don’t need to do anything” is not true.',
   'rule.landlord_changed.ev': 'Registry ownership moved: {change}',
-  'rule.landlord_changed.evUnknown': 'Ownership change reported, but the new owner’s type is not confirmed',
+  'rule.landlord_changed.evUnknown': 'Ownership change since move-in: not sure',
 
   'rule.corporate_landlord.title': 'Landlord is a corporation',
   'rule.corporate_landlord.why':
@@ -254,18 +255,21 @@ const en: Dict = {
   'rule.resident_moved_out.ev': 'Resident registration not at the property · deposit not returned',
 
   'rule.no_move_in_report.title': 'No move-in report on record',
+  'rule.no_move_in_report.unknownTitle': 'Move-in report not confirmed yet',
   'rule.no_move_in_report.why':
     'The move-in report (전입신고) plus actual residence is what makes the lease effective against later buyers. File it on the balance day, never later than you can help.',
   'rule.no_move_in_report.ev': 'Move-in report: not filed',
   'rule.no_move_in_report.evUnknown': 'Move-in report: not sure',
 
   'rule.no_fixed_date.title': 'No fixed date obtained',
+  'rule.no_fixed_date.unknownTitle': 'Fixed date not confirmed yet',
   'rule.no_fixed_date.why':
     'A fixed date (확정일자) gives you priority over other creditors in the order of registration. Get it at the 주민센터 on the same day as the move-in report (with a leasehold registration order it becomes less relevant).',
   'rule.no_fixed_date.ev': 'Fixed date: not obtained · deposit not returned',
   'rule.no_fixed_date.evUnknown': 'Fixed date: not sure · deposit not returned',
 
   'rule.owner_mismatch.title': 'Registered owner does not match the person who signed',
+  'rule.owner_mismatch.unknownTitle': 'Registered owner not yet compared with the contract',
   'rule.owner_mismatch.why':
     'A lease signed with someone other than the registered owner may not bind the owner. Stop payments, check authority (power of attorney, corporate register), and confirm with the registry or a lawyer.',
   'rule.owner_mismatch.ev': 'Owner on registry ≠ landlord on contract',
@@ -297,6 +301,7 @@ const en: Dict = {
   'rule.building_violation.ev': 'Building register: violation or non-residential use',
 
   'rule.tax_delinquent.title': 'Landlord tax arrears',
+  'rule.tax_delinquent.unknownTitle': 'Tax arrears not checked yet',
   'rule.tax_delinquent.why':
     'Unpaid national and local taxes become claims that can take priority over your deposit. Ask for a 납세증명서 and check the 안심전세 app before signing.',
   'rule.tax_delinquent.evYes': 'Landlord has unpaid taxes',
@@ -842,10 +847,11 @@ const ko: Dict = {
   'rule.exemption_notice.evNoDate': '면책 통보 기록됨',
 
   'rule.landlord_changed.title': '임대인이 바뀜: {change}',
+  'rule.landlord_changed.unknownTitle': '소유권 변동 여부 아직 미확인',
   'rule.landlord_changed.why':
     '소유권이 바뀌어도 기존 임대차와 대항력이 자동으로 사라지지는 않지만, 새 소유주가 임대인이 됩니다. 보증과 대출은 저절로 승계되지 않으니 HUG와 은행에 승계 절차를 직접 밟아야 합니다. "따로 하실 건 없다"는 말을 믿지 마세요.',
   'rule.landlord_changed.ev': '등기상 소유권 이전: {change}',
-  'rule.landlord_changed.evUnknown': '소유권 변경은 있으나 새 임대인 유형 미확인',
+  'rule.landlord_changed.evUnknown': '입주 후 소유권 변동 여부: 모르겠음',
 
   'rule.corporate_landlord.title': '임대인이 법인',
   'rule.corporate_landlord.why':
@@ -858,18 +864,21 @@ const ko: Dict = {
   'rule.resident_moved_out.ev': '주민등록이 그 집에 없음 · 보증금 미반환',
 
   'rule.no_move_in_report.title': '전입신고 이력 없음',
+  'rule.no_move_in_report.unknownTitle': '전입신고 여부 아직 미확인',
   'rule.no_move_in_report.why':
     '전입신고와 실제 거주가 있어야 임대차가 뒤에 오는 매수인에게 효력이 생깁니다. 잔금일에 바로 하세요.',
   'rule.no_move_in_report.ev': '전입신고: 안 함',
   'rule.no_move_in_report.evUnknown': '전입신고: 모르겠음',
 
   'rule.no_fixed_date.title': '확정일자 없음',
+  'rule.no_fixed_date.unknownTitle': '확정일자 여부 아직 미확인',
   'rule.no_fixed_date.why':
     '확정일자는 등기 순위상 다른 채권자보다 먼저 변제받을 권리를 줍니다. 전입신고와 같은 날 주민센터에서 받으세요(임차권등기명령을 걸면 덜 중요해집니다).',
   'rule.no_fixed_date.ev': '확정일자: 없음 · 보증금 미반환',
   'rule.no_fixed_date.evUnknown': '확정일자: 모르겠음 · 보증금 미반환',
 
   'rule.owner_mismatch.title': '등기된 소유주와 계약 상대가 다름',
+  'rule.owner_mismatch.unknownTitle': '등기 소유주와 계약 상대 아직 미대조',
   'rule.owner_mismatch.why':
     '등기된 소유주가 아닌 사람과 계약하면 소유주에게 효력이 없을 수 있습니다. 지급을 멈추고 위임장·법인등기부로 권한을 확인한 뒤 등기소나 변호사와 상의하세요.',
   'rule.owner_mismatch.ev': '등기 소유주 ≠ 계약 임대인',
@@ -900,6 +909,7 @@ const ko: Dict = {
   'rule.building_violation.ev': '건축물대장: 위반건축물 또는 주택 외 용도',
 
   'rule.tax_delinquent.title': '임대인 세금 체납',
+  'rule.tax_delinquent.unknownTitle': '세금 체납 여부 아직 미확인',
   'rule.tax_delinquent.why':
     '체납 국세·지방세는 보증금보다 우선하는 채권이 될 수 있습니다. 계약 전에 납세증명서를 받고 안심전세 앱에서 확인하세요.',
   'rule.tax_delinquent.evYes': '임대인 세금 체납 있음',

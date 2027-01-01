@@ -1526,6 +1526,9 @@ button {
   --ns-panelbg: #ffffff;
   --ns-msgbg: #f4f8fb;
   --ns-muted: #59636e;
+  /* The runtime header sits directly on this section's dark background: keep its
+     title light (the runtime defaults to inheriting the app text colour). */
+  --ns-header-fg: #eef6fc;
   max-width: 980px;
   color: var(--ink);
 }
@@ -1545,6 +1548,10 @@ button {
 
 #agent-app .ns-header {
   flex-wrap: wrap;
+}
+
+#agent-app .ns-breadcrumb {
+  color: #9fbdd0;
 }
 
 #agent-app .ns-settings-body label {
@@ -1778,6 +1785,12 @@ body > dialog button {
 
   .assistant-tools {
     flex-direction: column;
+  }
+
+  /* In a column the flex-basis of 280px would become a 280px-tall blank box; let
+     each tool take its content height on small screens. */
+  .assistant-tools > * {
+    flex: 0 0 auto;
   }
 
   .breakdown li {
