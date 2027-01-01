@@ -19,6 +19,7 @@
 **Links**
 - Live site (public URL): `https://jeonse-guard-one.vercel.app/`
 - Code repository: `https://github.com/Dev-Gony/jeonse-guard`
+- Community kit (playbook JSON + contract-facts schema): `https://github.com/Dev-Gony/jeonse-guard/tree/main/community`
 - Agent manifest: `https://jeonse-guard-one.vercel.app/agent-manifest.json`
 - Network URL: `https://jeonse-guard-one.vercel.app/jeonse_guard`
 - Demo video (YouTube, public, < 2 min): **`<YouTube URL — to be added after recording>`**
@@ -68,6 +69,7 @@ That story is the product. **Jeonse Guard** checks the lease before you sign, ex
 - A real, specific problem and audience (Korean jeonse tenants and their families) with a genuine 240-day recovery story anonymised into the D+240 scenario — the scenario's dates are computed relative to today, so the demo always reads "D+5" today.
 - Full Stage 1 conformance with the official checker, including the headless-browser page check (`page.runs`, `page.grounded`, `page.partner`, `page.key` PASS).
 - Privacy by construction: no personal identifiers are collected; everything runs in the browser; the site pays for no model; every agent-callable action is reversible.
+- **A small community kit**: the anonymised D+240 playbook as JSON (5 milestones, 17 documents, 16 ordered actions) and a JSON Schema for the 32 contract facts, published at https://github.com/Dev-Gony/jeonse-guard/tree/main/community for other Korean civic-tech agent sites to reuse.
 
 ### What we learned
 
@@ -79,7 +81,7 @@ That story is the product. **Jeonse Guard** checks the lease before you sign, ex
 
 - Run the real-model conformance pass with a low-limit Otari key (`P2 page.model`) and try the chat with a live provider key.
 - Connect a partner agentic site (e.g. a tenant-union or legal-aid network) through the peer-link protocol so another network can ask "is this contract risky?" through this site's published network.
-- Publish the checklist contract-facts schema and the anonymised D+240 playbook as a reusable template for other Korean civic-tech agent sites.
+- Grow the community kit (Korean labels, a test corpus) and invite a tenant-union or legal-aid site to consume the playbook through its own agent.
 - More official data adapters (registry / building-register lookup) that stay browser-side or behind an MCP server with user consent.
 
 ---
