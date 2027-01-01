@@ -1,0 +1,562 @@
+{
+  "app": "Jeonse Guard",
+  "version": 1,
+  "generatedAt": "2027-01-01T14:04:12.770Z",
+  "language": "en",
+  "disclaimer": "Jeonse Guard provides general information, not legal advice. Verify with HUG, the registry, or a lawyer.",
+  "summary": {
+    "score": 100,
+    "grade": "critical",
+    "recovered": false,
+    "headline": "Critical risk. The deposit is exposed — follow the action plan in order.",
+    "narrative": "Risk level: Critical (100/100).\nCritical risk. The deposit is exposed — follow the action plan in order.\nDo first:\n1. Do not move out or move your resident registration yet\n2. Re-register your residence at the property (재전입)\n3. File a leasehold registration order (임차권등기명령)\nThis summary is general information, not legal advice."
+  },
+  "inputs": {
+    "stage": "exemption_notice",
+    "capitalArea": true,
+    "deposit": 100000000,
+    "marketValue": 125000000,
+    "seniorDebt": 20000000,
+    "housingType": "villa",
+    "landlordType": "corporation",
+    "landlordChanged": "corporation",
+    "registryFresh": "yes",
+    "ownerMatchesContract": "yes",
+    "trustRegistered": "no",
+    "seizureOrAuction": "no",
+    "buildingViolation": "no",
+    "taxDelinquent": "unknown",
+    "moveInReported": "yes",
+    "fixedDate": "no",
+    "residentAtProperty": "no",
+    "depositReturned": "no",
+    "guaranteeType": "hug_return",
+    "guaranteeValid": "no",
+    "exemptionNotice": "yes",
+    "noticeDate": "2026-12-27",
+    "leaseEndDate": "2026-11-22",
+    "landlordResponsive": "no",
+    "clauseMortgageClearance": "unknown",
+    "clauseGuaranteeRefund": "unknown",
+    "clauseLandlordChangeNotice": "unknown",
+    "loanPrecheck": "yes",
+    "reRegistered": "no",
+    "leaseholdOrder": "no",
+    "guaranteeReapplied": "no",
+    "guaranteeApproved": "no"
+  },
+  "assessment": {
+    "rulesVersion": "2026.12.1",
+    "score": 100,
+    "grade": "critical",
+    "recovered": false,
+    "metrics": {
+      "jeonseRatio": 96,
+      "guaranteeCap": 700000000,
+      "withinGuaranteeCap": true,
+      "daysToLeaseEnd": -40,
+      "daysSinceNotice": 5,
+      "hasOpposability": false,
+      "hasPriorityRight": false
+    },
+    "counts": {
+      "critical": 2,
+      "high": 4,
+      "medium": 2,
+      "low": 1,
+      "pass": 0,
+      "unknown": 1
+    },
+    "breakdown": [
+      {
+        "category": "legal",
+        "label": "Opposability & residence",
+        "penalty": 66
+      },
+      {
+        "category": "guarantee",
+        "label": "Guarantee",
+        "penalty": 65
+      },
+      {
+        "category": "timeline",
+        "label": "Timeline & landlord",
+        "penalty": 35
+      },
+      {
+        "category": "registry",
+        "label": "Registry & property",
+        "penalty": 24
+      }
+    ],
+    "findings": [
+      {
+        "id": "exemption_notice",
+        "status": "critical",
+        "penalty": 50,
+        "category": "guarantee",
+        "title": "Guarantee exemption notice received",
+        "why": "Once the guarantor says it will not perform (면책), the guarantee stops being a backstop. The job now is to restore your legal protections, register a leasehold order if needed, and file the performance claim inside the statutory window.",
+        "evidence": [
+          "Notice recorded 2026-12-27 · D+5 since the notice"
+        ]
+      },
+      {
+        "id": "landlord_changed",
+        "status": "high",
+        "penalty": 18,
+        "category": "legal",
+        "title": "Landlord changed: a corporation",
+        "why": "An ownership change does not erase an existing lease or your opposability, but the new owner is now your landlord. Your guarantee and loan do not transfer by themselves — you must ask HUG and the bank to complete succession. “You don’t need to do anything” is not true.",
+        "evidence": [
+          "Registry ownership moved: a corporation"
+        ]
+      },
+      {
+        "id": "corporate_landlord",
+        "status": "low",
+        "penalty": 4,
+        "category": "legal",
+        "title": "Landlord is a corporation",
+        "why": "With a corporate landlord, check the corporate registry (법인등기부), the representative’s authority and the corporate seal. Keep a contract in the corporation’s name.",
+        "evidence": [
+          "Landlord type: corporation"
+        ]
+      },
+      {
+        "id": "resident_moved_out",
+        "status": "critical",
+        "penalty": 30,
+        "category": "legal",
+        "title": "Resident registration is not at the property while the deposit is unpaid",
+        "why": "Opposability (대항력) normally ends when you move out and transfer your 주민등록. While the deposit is unpaid, do not move your resident registration out and do not hand back the keys. If you already moved out, a re-registration (재전입) or a leasehold registration order (임차권등기명령) may restore protection — check the door code still works and act fast.",
+        "evidence": [
+          "Resident registration not at the property · deposit not returned"
+        ]
+      },
+      {
+        "id": "no_fixed_date",
+        "status": "medium",
+        "penalty": 14,
+        "category": "legal",
+        "title": "No fixed date obtained",
+        "why": "A fixed date (확정일자) gives you priority over other creditors in the order of registration. Get it at the 주민센터 on the same day as the move-in report (with a leasehold registration order it becomes less relevant).",
+        "evidence": [
+          "Fixed date: not obtained · deposit not returned"
+        ]
+      },
+      {
+        "id": "tax_delinquent",
+        "status": "unknown",
+        "penalty": 4,
+        "category": "registry",
+        "title": "Tax arrears not checked yet",
+        "why": "Unpaid national and local taxes become claims that can take priority over your deposit. Ask for a 납세증명서 and check the 안심전세 app before signing.",
+        "evidence": [
+          "Tax arrears not checked yet"
+        ]
+      },
+      {
+        "id": "jeonse_ratio",
+        "status": "high",
+        "penalty": 20,
+        "category": "registry",
+        "title": "Jeonse ratio is 96%",
+        "why": "At this ratio, a small price fall or a new mortgage puts your deposit behind the claims. Renegotiate or reconsider.",
+        "evidence": [
+          "Deposit ₩100,000,000 + senior debt ₩20,000,000 = ₩120,000,000 against a market value of ₩125,000,000 (96%)"
+        ]
+      },
+      {
+        "id": "guarantee_invalid",
+        "status": "high",
+        "penalty": 15,
+        "category": "guarantee",
+        "title": "Guarantee is not currently valid",
+        "why": "A guarantee that lapsed (on expiry, an ownership change or an exemption notice) no longer protects the deposit. Contact the guarantor to see whether it can be restored or claimed.",
+        "evidence": [
+          "Guarantee validity: no"
+        ]
+      },
+      {
+        "id": "lease_ending",
+        "status": "high",
+        "penalty": 20,
+        "category": "timeline",
+        "title": "Lease is ending with the deposit unpaid",
+        "why": "At the end of the lease, do not move out or move your resident registration before the deposit is in your account. Ask HUG and the bank in writing what happens at expiry, and start the leasehold-order and claim steps first.",
+        "evidence": [
+          "Lease ended 40 days ago · deposit not returned"
+        ]
+      },
+      {
+        "id": "landlord_unresponsive",
+        "status": "medium",
+        "penalty": 15,
+        "category": "timeline",
+        "title": "Landlord is not responding about the deposit",
+        "why": "Evasive replies, a new contact person every time, or no answer near expiry are a warning sign. Put every request in a certified mail (내용증명) and keep the receipts.",
+        "evidence": [
+          "Landlord response: Not answering at all"
+        ]
+      }
+    ]
+  },
+  "actionPlan": [
+    {
+      "priority": 1,
+      "urgency": "now",
+      "title": "Do not move out or move your resident registration yet",
+      "detail": "Until the deposit is in your account, keep your 주민등록 at the property and do not hand back the keys or the door code. Moving out first is the single most common way tenants lose their guarantee.",
+      "documents": [
+        "Original lease contract (임대차계약서)",
+        "Deposit payment proof & loan statements"
+      ]
+    },
+    {
+      "priority": 2,
+      "urgency": "now",
+      "title": "Re-register your residence at the property (재전입)",
+      "detail": "If you already moved out and the deposit is unpaid, check whether the old door code still opens. If it does, move back in (even a mattress and a rice cooker), and re-register at the 주민센터. A lawyer in the reference case advised exactly this: while the deposit is unpaid, re-registration can be done without a new lease. Ask a lawyer or 대한법률구조공단 before acting.",
+      "documents": [
+        "ID card (신분증)",
+        "Resident registration certificate (주민등록등본)"
+      ],
+      "link": {
+        "label": "정부24 (gov.kr)",
+        "url": "https://www.gov.kr"
+      }
+    },
+    {
+      "priority": 3,
+      "urgency": "now",
+      "title": "File a leasehold registration order (임차권등기명령)",
+      "detail": "The district court can order a registration that keeps your opposability and priority after you move out. It took about 3 weeks in the reference case, plus a week when the owner did not collect the notice. Bring both the old contract and the new owner’s contract if the landlord changed.",
+      "documents": [
+        "Original lease contract (임대차계약서)",
+        "Lease contract in the new owner’s name",
+        "Deposit payment proof & loan statements",
+        "Resident registration certificate (주민등록등본)",
+        "Registry extract (등기부등본)"
+      ],
+      "link": {
+        "label": "대법원 전자민원센터 (scourt.go.kr)",
+        "url": "https://www.scourt.go.kr"
+      }
+    },
+    {
+      "priority": 4,
+      "urgency": "now",
+      "title": "File the HUG guarantee performance claim (보증이행 청구)",
+      "detail": "Apply after 1 month from lease end, and within 3 months of the guarantee accident. Send everything in copies of 2–3 sets, photograph each page, and keep every receipt. In the reference case the approval came at D+240 and paid the deposit in full to the loan bank.",
+      "documents": [
+        "Guarantee certificate & policy (보증서·약관)",
+        "Exemption notice (보증이행 면책 통보서)",
+        "Leasehold order application & decision (임차권등기명령 신청서·결정문)",
+        "Deposit payment proof & loan statements",
+        "Copies of everything sent to HUG (2–3 sets)"
+      ],
+      "link": {
+        "label": "HUG (khug.or.kr)",
+        "url": "https://www.khug.or.kr"
+      }
+    },
+    {
+      "priority": 5,
+      "urgency": "now",
+      "title": "Transfer the guarantee and loan to the new owner",
+      "detail": "Take the new lease contract in the new owner’s name and the corporate register to HUG and the bank and complete guarantee succession / assignment of claims. Do not accept “there is nothing you need to do”.",
+      "documents": [
+        "Lease contract in the new owner’s name",
+        "Corporate registry & power of attorney (법인등기부등본·위임장)",
+        "Guarantee certificate & policy (보증서·약관)"
+      ],
+      "link": {
+        "label": "HUG (khug.or.kr)",
+        "url": "https://www.khug.or.kr"
+      }
+    },
+    {
+      "priority": 6,
+      "urgency": "now",
+      "title": "Send a certified mail (내용증명) demanding the deposit",
+      "detail": "A 내용증명 needs three copies (sender, post office, file). It creates a dated record and often brings the landlord to the table. Keep every receipt.",
+      "documents": [
+        "Certified mail, 3 copies (내용증명 3부)",
+        "Original lease contract (임대차계약서)"
+      ]
+    },
+    {
+      "priority": 7,
+      "urgency": "now",
+      "title": "Get free legal help (대한법률구조공단, 132)",
+      "detail": "Consultation is free for eligible tenants. If the first branch is booked for weeks, ask another branch — in the reference case a nearby branch had a slot the next day.",
+      "documents": [
+        "Registry extract (등기부등본)",
+        "Original lease contract (임대차계약서)"
+      ],
+      "link": {
+        "label": "대한법률구조공단 (klac.or.kr)",
+        "url": "https://www.klac.or.kr"
+      }
+    },
+    {
+      "priority": 8,
+      "urgency": "soon",
+      "title": "Get a lease contract in the new owner’s name",
+      "detail": "Keep both the old contract and the new one. The court and HUG will ask for both when the landlord has changed.",
+      "documents": [
+        "Original lease contract (임대차계약서)",
+        "Lease contract in the new owner’s name",
+        "Corporate registry & power of attorney (법인등기부등본·위임장)"
+      ]
+    },
+    {
+      "priority": 9,
+      "urgency": "soon",
+      "title": "Pull a fresh registry extract and building register",
+      "detail": "Check 갑구 (ownership, seizure, auction), 을구 (mortgages) and 건축물대장 (violation, residential use). Do it today, then again before any payment.",
+      "documents": [
+        "Registry extract (등기부등본)",
+        "Building register (건축물대장)"
+      ],
+      "link": {
+        "label": "인터넷등기소 (iros.go.kr)",
+        "url": "https://www.iros.go.kr"
+      }
+    },
+    {
+      "priority": 10,
+      "urgency": "soon",
+      "title": "Check the landlord’s tax arrears",
+      "detail": "Ask for a 납세증명서, check 홈택스/위택스 and the 안심전세 app. Unpaid taxes can rank ahead of your deposit.",
+      "documents": [
+        "Landlord tax payment certificate (납세증명서)"
+      ],
+      "link": {
+        "label": "홈택스 (hometax.go.kr)",
+        "url": "https://www.hometax.go.kr"
+      }
+    },
+    {
+      "priority": 11,
+      "urgency": "soon",
+      "title": "File the move-in report and get a fixed date on the balance day",
+      "detail": "Go to the 주민센터 the same day you pay the balance: move-in report (전입신고) and fixed date (확정일자) together. Keep the stamps and the resident registration certificate.",
+      "documents": [
+        "Resident registration certificate (주민등록등본)",
+        "Fixed-date confirmation (확정일자부)"
+      ],
+      "link": {
+        "label": "정부24 (gov.kr)",
+        "url": "https://www.gov.kr"
+      }
+    },
+    {
+      "priority": 12,
+      "urgency": "before_expiry",
+      "title": "Apply for a deposit-return guarantee (HUG / HF)",
+      "detail": "Apply as soon as you have the move-in report and fixed date. If the guarantee is refused, treat that as a signal the contract is too risky.",
+      "documents": [
+        "Guarantee certificate & policy (보증서·약관)"
+      ],
+      "link": {
+        "label": "HUG (khug.or.kr)",
+        "url": "https://www.khug.or.kr"
+      }
+    },
+    {
+      "priority": 13,
+      "urgency": "before_expiry",
+      "title": "Confirm the expiry procedure in writing, 3+ months ahead",
+      "detail": "Ask HUG and the bank in writing what happens at expiry: renewal, automatic release, or a performance claim. Do not rely on a phone call.",
+      "documents": [
+        "Guarantee certificate & policy (보증서·약관)",
+        "Original lease contract (임대차계약서)"
+      ],
+      "link": {
+        "label": "HUG (khug.or.kr)",
+        "url": "https://www.khug.or.kr"
+      }
+    },
+    {
+      "priority": 14,
+      "urgency": "maintain",
+      "title": "Photograph and duplicate every document you submit",
+      "detail": "In the reference case HUG repeatedly asked again for documents it had already received. Keep 2–3 copies of everything and note the date of each submission.",
+      "documents": [
+        "Photos of submitted documents",
+        "Copies of everything sent to HUG (2–3 sets)"
+      ]
+    },
+    {
+      "priority": 15,
+      "urgency": "maintain",
+      "title": "Keep paying or recording the loan interest",
+      "detail": "While the claim is pending the loan stays yours and interest accrues (₩13,920 a day in the reference case; ₩3,340,800 over 240 days). Ask the bank about deferral and keep every statement.",
+      "documents": [
+        "Loan account record"
+      ]
+    },
+    {
+      "priority": 16,
+      "urgency": "maintain",
+      "title": "Open the registry extract daily while in dispute",
+      "detail": "Check that the owner is not registering new rights over the property. It takes one minute a day.",
+      "documents": [
+        "Registry extract (등기부등본)"
+      ],
+      "link": {
+        "label": "인터넷등기소 (iros.go.kr)",
+        "url": "https://www.iros.go.kr"
+      }
+    }
+  ],
+  "documents": [
+    {
+      "id": "registry",
+      "label": "Registry extract (등기부등본)",
+      "why": "Shows ownership (갑구), mortgages and liens (을구), seizure and auction entries.",
+      "where": "인터넷등기소 (iros.go.kr)"
+    },
+    {
+      "id": "building_register",
+      "label": "Building register (건축물대장)",
+      "why": "Shows illegal-building marks and whether the use is residential.",
+      "where": "정부24 (gov.kr)"
+    },
+    {
+      "id": "lease_contract",
+      "label": "Original lease contract (임대차계약서)",
+      "why": "The court and HUG ask for it; keep the original and copies.",
+      "where": "Your file · landlord"
+    },
+    {
+      "id": "new_contract",
+      "label": "Lease contract in the new owner’s name",
+      "why": "A landlord change needs a contract in the new owner’s name; keep both contracts.",
+      "where": "New landlord · corporate officer"
+    },
+    {
+      "id": "corporate_register",
+      "label": "Corporate registry & power of attorney (법인등기부등본·위임장)",
+      "why": "Shows who can act for the corporate landlord and with what seal.",
+      "where": "인터넷등기소 · landlord"
+    },
+    {
+      "id": "resident_registration",
+      "label": "Resident registration certificate (주민등록등본)",
+      "why": "Proves where you live and the date the move-in report took effect.",
+      "where": "주민센터 · 정부24"
+    },
+    {
+      "id": "fixed_date_stamp",
+      "label": "Fixed-date confirmation (확정일자부)",
+      "why": "Proves the date you get priority over other creditors.",
+      "where": "주민센터"
+    },
+    {
+      "id": "payment_proof",
+      "label": "Deposit payment proof & loan statements",
+      "why": "Bank transfers, receipt, loan account statements and interest payments.",
+      "where": "Your bank"
+    },
+    {
+      "id": "bank_statement",
+      "label": "Loan account record",
+      "why": "Shows overdue interest and the final payout to the loan bank.",
+      "where": "Your bank"
+    },
+    {
+      "id": "guarantee_policy",
+      "label": "Guarantee certificate & policy (보증서·약관)",
+      "why": "Shows the guarantee type, period and exclusions (면책 사유).",
+      "where": "HUG · HF · insurer"
+    },
+    {
+      "id": "exemption_notice",
+      "label": "Exemption notice (보증이행 면책 통보서)",
+      "why": "The notice that says the guarantor will not perform — the clock starts here.",
+      "where": "HUG · insurer"
+    },
+    {
+      "id": "certified_mail",
+      "label": "Certified mail, 3 copies (내용증명 3부)",
+      "why": "Sender copy, post office receipt and file copy; it dates your demand.",
+      "where": "Post office"
+    },
+    {
+      "id": "leasehold_order",
+      "label": "Leasehold order application & decision (임차권등기명령 신청서·결정문)",
+      "why": "Shows the court order that preserves opposability after move-out.",
+      "where": "District court (법원) · 등기소"
+    },
+    {
+      "id": "claim_receipts",
+      "label": "Copies of everything sent to HUG (2–3 sets)",
+      "why": "HUG may ask again for documents it already received; keep copies and dates.",
+      "where": "Your file"
+    },
+    {
+      "id": "tax_certificate",
+      "label": "Landlord tax payment certificate (납세증명서)",
+      "why": "Shows unpaid national and local taxes that could rank ahead of you.",
+      "where": "홈택스 · 위택스 · landlord"
+    },
+    {
+      "id": "id_card",
+      "label": "ID card (신분증)",
+      "why": "Needed at the 주민센터, court and HUG counters.",
+      "where": "Your wallet"
+    },
+    {
+      "id": "photo_evidence",
+      "label": "Photos of submitted documents",
+      "why": "Photograph every page you submit and note the date and counter.",
+      "where": "Your phone"
+    }
+  ],
+  "recovery": {
+    "noticeDate": "2026-12-27",
+    "day": 5,
+    "referenceDays": 240,
+    "referenceInterestKrw": 3340800,
+    "milestones": [
+      {
+        "id": "notice",
+        "label": "Exemption notice received",
+        "hint": "Day 0 — the clock starts. Secure the evidence pack.",
+        "done": true,
+        "referenceDay": 0
+      },
+      {
+        "id": "re_registered",
+        "label": "Re-registered residence (재전입)",
+        "hint": "Restores opposability while the old door code still works.",
+        "done": false,
+        "referenceDay": 7
+      },
+      {
+        "id": "leasehold_order",
+        "label": "Leasehold order completed (임차권등기명령)",
+        "hint": "About 3 weeks at court, plus a week if the owner does not collect the notice.",
+        "done": false,
+        "referenceDay": 35
+      },
+      {
+        "id": "guarantee_reapplied",
+        "label": "Guarantee performance claim filed (보증이행 청구)",
+        "hint": "After 1 month from lease end, within 3 months of the guarantee accident.",
+        "done": false,
+        "referenceDay": 70
+      },
+      {
+        "id": "guarantee_approved",
+        "label": "Full approval (전액 승인)",
+        "hint": "The deposit is paid to the loan bank; keep every document.",
+        "done": false,
+        "referenceDay": 240
+      }
+    ]
+  }
+}

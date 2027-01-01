@@ -193,6 +193,14 @@ DEVPOST_SUBMISSION.md      submission text draft, video script, pre-submit check
 3. With a low-limit Otari key, run the real-model path: `CONFORMANCE_OTARI_API_KEY=<key> node conformance/check_site.mjs https://jeonse-guard-one.vercel.app/` to settle `P2 page.model`, and try the sample queries in the chat.
 4. Record the < 2-minute demo video (browser footage + the entrant explaining) and submit on Devpost (see `DEVPOST_SUBMISSION.md`).
 
+## Community tools (`community/`)
+
+Reusable pieces for other Korean civic-tech agent sites — see [`community/README.md`](community/README.md):
+
+- [`community/d240-playbook.json`](community/d240-playbook.json) — the anonymised D+240 exemption-notice recovery playbook (5 milestones, 17 documents, 16 ordered actions) as JSON.
+- [`community/contract-facts.schema.json`](community/contract-facts.schema.json) — JSON Schema (draft 2020-12) for the 32 contract facts (no personal identifiers; `unknown` is a first-class answer).
+- [`community/example-crisis-report.json`](community/example-crisis-report.json) — an export from the live app for the crisis scenario.
+
 ## Licences & attribution
 
 - App code: MIT (`LICENSE`).

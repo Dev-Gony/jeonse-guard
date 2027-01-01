@@ -1,0 +1,282 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jeonse-guard-one.vercel.app/community/contract-facts.schema.json",
+  "title": "Jeonse Guard contract facts",
+  "description": "Contract facts only — no name, address, phone number, account number or landlord name. This is the input object accepted by the Jeonse Guard site actions (assess_contract, update_checklist) and written into its exported report (inputs). Reusable by other Korean civic-tech agent sites.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "stage",
+    "capitalArea",
+    "deposit",
+    "marketValue",
+    "seniorDebt",
+    "housingType",
+    "landlordType",
+    "landlordChanged",
+    "registryFresh",
+    "ownerMatchesContract",
+    "trustRegistered",
+    "seizureOrAuction",
+    "buildingViolation",
+    "taxDelinquent",
+    "moveInReported",
+    "fixedDate",
+    "residentAtProperty",
+    "depositReturned",
+    "guaranteeType",
+    "guaranteeValid",
+    "exemptionNotice",
+    "noticeDate",
+    "leaseEndDate",
+    "landlordResponsive",
+    "clauseMortgageClearance",
+    "clauseGuaranteeRefund",
+    "clauseLandlordChangeNotice",
+    "loanPrecheck",
+    "reRegistered",
+    "leaseholdOrder",
+    "guaranteeReapplied",
+    "guaranteeApproved"
+  ],
+  "properties": {
+    "stage": {
+      "enum": [
+        "before_signing",
+        "signed_before_movein",
+        "moved_in",
+        "deposit_due",
+        "exemption_notice"
+      ],
+      "description": "Lease lifecycle stage."
+    },
+    "capitalArea": {
+      "type": "boolean",
+      "description": "Property in the Seoul capital area (수도권) — HUG cap 700M KRW vs 500M elsewhere (illustrative)."
+    },
+    "deposit": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Jeonse deposit in KRW (전세보증금)."
+    },
+    "marketValue": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Estimated market value in KRW; 0 = not checked."
+    },
+    "seniorDebt": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Mortgages (채권최고액), seizures and other prior claims in KRW."
+    },
+    "housingType": {
+      "enum": [
+        "apartment",
+        "villa",
+        "officetel",
+        "detached",
+        "other",
+        "unknown"
+      ]
+    },
+    "landlordType": {
+      "enum": [
+        "individual",
+        "corporation",
+        "trust",
+        "public",
+        "unknown"
+      ]
+    },
+    "landlordChanged": {
+      "enum": [
+        "no",
+        "corporation",
+        "trust",
+        "other",
+        "unknown"
+      ]
+    },
+    "registryFresh": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "description": "Registry extract read within the last 7 days."
+    },
+    "ownerMatchesContract": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "description": "Registered owner matches the person/entity who signed."
+    },
+    "trustRegistered": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "seizureOrAuction": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "buildingViolation": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "taxDelinquent": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "moveInReported": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "description": "Move-in report (전입신고) filed."
+    },
+    "fixedDate": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "description": "Fixed date (확정일자) obtained."
+    },
+    "residentAtProperty": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "depositReturned": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "guaranteeType": {
+      "enum": [
+        "hug_return",
+        "hug_loan",
+        "hf",
+        "sgi",
+        "other",
+        "none",
+        "unknown"
+      ]
+    },
+    "guaranteeValid": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "exemptionNotice": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "description": "Guarantee exemption notice (보증이행 면책 통보) received."
+    },
+    "noticeDate": {
+      "type": "string",
+      "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+      "description": "ISO date the notice arrived ('' if unknown)."
+    },
+    "leaseEndDate": {
+      "type": "string",
+      "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+      "description": "ISO date the lease ends ('' if unknown)."
+    },
+    "landlordResponsive": {
+      "enum": [
+        "yes",
+        "evasive",
+        "no",
+        "unknown"
+      ]
+    },
+    "clauseMortgageClearance": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "description": "Special clause: mortgage cleared before the balance is paid (잔금 전 근저당 말소)."
+    },
+    "clauseGuaranteeRefund": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "description": "Special clause: contract cancelled and deposit refunded if guarantee/loan is refused."
+    },
+    "clauseLandlordChangeNotice": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "description": "Special clause: succession and notice when the landlord changes."
+    },
+    "loanPrecheck": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "reRegistered": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "description": "Recovery: residence re-registered at the property (재전입)."
+    },
+    "leaseholdOrder": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "description": "Recovery: leasehold registration order filed or completed (임차권등기명령)."
+    },
+    "guaranteeReapplied": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "description": "Recovery: HUG guarantee performance claimed (보증이행 청구)."
+    },
+    "guaranteeApproved": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "description": "Recovery: HUG approved the claim in full (전액 승인)."
+    }
+  }
+}
